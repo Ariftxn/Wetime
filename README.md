@@ -2,7 +2,7 @@
 
 # ⏱️ Wetime
 
-**Timer Interval SKD / CPNS Berbasis Liquid Glass Aura**
+**Timer Interval SKD / CPNS**
 
 [![Android CI](https://img.shields.io/badge/Build-GitHub%20Actions-7C3AED?style=for-the-badge&logo=githubactions&logoColor=white)](../../actions)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-C64BFF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
