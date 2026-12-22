@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wetime</string>
+    <string name="notif_channel_name">Timer SKD Aktif</string>
+    <string name="notif_channel_desc">Menampilkan progres timer SKD dan kontrol berhenti saat layar mati</string>
+</resources>

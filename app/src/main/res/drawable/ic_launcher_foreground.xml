@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top stopwatch crown -->
+    <path
+        android:pathData="M48,29h12v5h-12z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M51.5,33h5v6h-5z"
+        android:fillColor="#FFFFFFFF" />
+    <!-- Outer glossy ring -->
+    <path
+        android:pathData="M54,37c13.81,0 25,11.19 25,25s-11.19,25 -25,25 -25,-11.19 -25,-25 11.19,-25 25,-25z"
+        android:strokeWidth="5.5"
+        android:strokeColor="#FFFFFFFF"
+        android:fillColor="#22FFFFFF" />
+    <!-- Minute and hour hands -->
+    <path
+        android:pathData="M54,62l0,-13"
+        android:strokeWidth="4.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,62l9.5,5.5"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Side button -->
+    <path
+        android:pathData="M71,41l4.5,-4.5"
+        android:strokeWidth="4.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+</vector>

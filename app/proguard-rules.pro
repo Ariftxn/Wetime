@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keep class com.ariftxn.wetime.data.** { *; }
+-keep class com.google.gson.** { *; }
