@@ -19,7 +19,7 @@
 
 | Fitur | Deskripsi |
 | :--- | :--- |
-| **Liquid Glass Aura UI** | Tema gelap premium dengan aura gradasi **pink ke ungu**, efek frosted glass, specular rim highlight, dan tombol neon. |
+| **Liquid Glass UI** | Tema gelap premium dengan aura gradasi **pink ke ungu**, efek frosted glass, specular rim highlight, dan tombol neon. |
 | **Repeating Interval Engine** | Habis di detik `0` → alarm menyala sesuai durasi (default `1` detik, adjustable) → reset otomatis ke detik awal sampai seluruh repetisi selesai. |
 | **Aba-aba `3 • 2 • 1`** | Hitung mundur persiapan sebelum soal #1 dimulai, lengkap dengan animasi & beep opsional. |
 | **Kontrol Bersih (`Mulai` & `Stop`)** | Fokus ujian murni: klik **Mulai** untuk jalan, klik **Stop** untuk berhenti dan langsung memicu **Evaluasi SKD**. |
